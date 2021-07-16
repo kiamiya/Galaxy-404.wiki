@@ -14,11 +14,11 @@ Seule solution : trouver une nouvelle planète dans une Galaxie hostile
 ### Gameplay
 2D Arcade Shoot  them up à défilement  horizontal
 ### Features
-* Viser le score le plus haut, serez- vous le numéro 1 du tableau de score en ligne ?
-* Un ultime dévastateur
-* Des upgrades de vaisseau
-* 2 players
-* Une customisation de vaisseau UNIQUE en fin de boss
+* Viser le score le plus haut, serez- vous le numéro 1 du tableau de score en ligne ? &#10008;
+* Un ultime dévastateur &#10004;
+* Des upgrades de vaisseau &#10004;
+* 2 players &#10008;
+* Une customisation de vaisseau UNIQUE en fin de boss &#10008;
  
 ### Inspiration / Compétition
 
